@@ -9,8 +9,9 @@
 | 文件 | 公开 URL | 用途 |
 |---|---|---|
 | `index.html` | https://steadyhanddev.github.io/ | 导航首页 |
-| `hanzitattoo-privacy.html` | https://steadyhanddev.github.io/hanzitattoo-privacy.html | HanziTattoo 隐私政策 |
-| `hanzitattoo-terms.html` | https://steadyhanddev.github.io/hanzitattoo-terms.html | HanziTattoo 使用条款 |
+| `tattoo-privacy.html` | https://steadyhanddev.github.io/tattoo-privacy.html | HanziTattoo 隐私政策 |
+| `tattoo-terms.html` | https://steadyhanddev.github.io/tattoo-terms.html | HanziTattoo 使用条款 |
+| `hanzitattoo-privacy.html` / `hanzitattoo-terms.html` | （旧链接，自动转发到上面两个新页） | 兼容旧链接，防止 404 |
 | `learncn-privacy.html` | https://steadyhanddev.github.io/learncn-privacy.html | RealChinese 隐私政策 |
 | `learncn-terms.html` | https://steadyhanddev.github.io/learncn-terms.html | RealChinese 使用条款 |
 
@@ -37,8 +38,8 @@ git push -u origin main
 HanziTattoo — `Assets/Scripts/AppConstants/AppConstants.cs`:
 
 ```
-public const string PrivacyPolicyURL = "https://steadyhanddev.github.io/hanzitattoo-privacy.html";
-public const string TermsOfUseURL    = "https://steadyhanddev.github.io/hanzitattoo-terms.html";
+public const string PrivacyPolicyURL = "https://steadyhanddev.github.io/tattoo-privacy.html";
+public const string TermsOfUseURL    = "https://steadyhanddev.github.io/tattoo-terms.html";
 ```
 
 RealChinese — `Assets/Scripts/AppConstants/AppConstants.cs`:
